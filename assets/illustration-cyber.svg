@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" role="img" aria-labelledby="title desc">
+  <title id="title">Illustration abstraite de cybersécurité</title>
+  <desc id="desc">Un monogramme MZ entouré de lignes et de nœuds dans une composition orange et noire.</desc>
+  <rect width="800" height="640" fill="#1d252c"/>
+  <rect x="36" y="36" width="728" height="568" fill="none" stroke="#e36b3d" stroke-width="2"/>
+  <path d="M80 470 L190 360 L275 415 L390 190 L505 310 L650 145 L720 220" fill="none" stroke="#f4f1ea" stroke-width="3"/>
+  <path d="M80 520 L205 480 L330 530 L465 430 L590 480 L720 410" fill="none" stroke="#e36b3d" stroke-width="2" opacity=".8"/>
+  <g fill="#e36b3d">
+    <circle cx="80" cy="470" r="8"/><circle cx="190" cy="360" r="8"/><circle cx="275" cy="415" r="8"/>
+    <circle cx="390" cy="190" r="8"/><circle cx="505" cy="310" r="8"/><circle cx="650" cy="145" r="8"/><circle cx="720" cy="220" r="8"/>
+  </g>
+  <g fill="none" stroke="#f4f1ea" stroke-width="2" opacity=".45">
+    <circle cx="400" cy="330" r="146"/><circle cx="400" cy="330" r="190"/><circle cx="400" cy="330" r="235"/>
+  </g>
+  <text x="400" y="354" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="112" font-weight="700" fill="#f4f1ea">MZ</text>
+  <text x="400" y="410" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="5" fill="#e36b3d">SECURITY / ENGINEERING</text>
+</svg>

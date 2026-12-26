@@ -1,0 +1,44 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "title": "Accueil — Mohamed Zouari"
+    },
+    {
+      "path": "/parcours.html",
+      "title": "Parcours académique"
+    },
+    {
+      "path": "/competences.html",
+      "title": "Compétences"
+    },
+    {
+      "path": "/experiences.html",
+      "title": "Expériences"
+    },
+    {
+      "path": "/projets.html",
+      "title": "Projets"
+    },
+    {
+      "path": "/evenements.html",
+      "title": "Activités"
+    },
+    {
+      "path": "/matieres.html",
+      "title": "Matières et TP"
+    },
+    {
+      "path": "/quiz.html",
+      "title": "Quiz cybersécurité"
+    },
+    {
+      "path": "/contact.html",
+      "title": "Contact"
+    },
+    {
+      "path": "/iit.html",
+      "title": "Témoignage IIT"
+    }
+  ]
+}
